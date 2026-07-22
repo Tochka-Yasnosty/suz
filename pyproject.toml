@@ -9,6 +9,7 @@ description = "Russian medical text parser with Natasha NER and rule-based extra
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["natasha>=1.6.0", "rich>=13.0"]
+optional-dependencies.test = ["pytest>=8.0"]
 
 [tool.setuptools.packages.find]
 where = ["."]
